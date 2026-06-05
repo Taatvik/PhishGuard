@@ -1,4 +1,4 @@
-# PhishGuard 🛡️
+# PhishGuard 
 
 **Real-time ML-powered phishing URL detection** - Chrome extension + FastAPI backend + React analyst dashboard.
 
